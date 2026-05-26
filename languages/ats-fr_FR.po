@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "month"
+msgstr "Mois"
+
+msgid "week"
+msgstr "Semaine"
+
+msgid "full_time"
+msgstr "Temps plein"
+
+msgid "part_time"
+msgstr "Travailler à temps partiel"
+
+msgid "permanent_job"
+msgstr "Emploi permanent"
+
+msgid "prospect_of_permanent_job"
+msgstr "Perspective d'emploi permanent"
+
+msgid "recruitment_and_selection"
+msgstr "Recrutement et sélection"
+
+msgid "internal_employee"
+msgstr "Employé interne"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Contrat temporaire"
+
+msgid "side_job"
+msgstr "Travail secondaire"
+
+msgid "interim"
+msgstr "Intérim"
+
+msgid "on_call"
+msgstr "Sur appel"
+
+msgid "hybrid_work"
+msgstr "Travail hybride"
