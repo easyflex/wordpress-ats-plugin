@@ -1,0 +1,24 @@
+<?php
+
+abstract class Ats_Abstract_Migrator {
+
+    /**
+     * Get database collation.
+     *
+     * @return string
+     */
+    protected function get_collation() {
+        global $wpdb;
+
+        if ( ! $wpdb->has_cap( 'collation' ) ) {
+            return '';
+        }
+
+        return $wpdb->get_charset_collate();
+    }
+
+    /**
+     * @return mixed
+     */
+    abstract function run();
+}

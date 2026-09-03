@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Lithuanian\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Mėnuo"
+
+msgid "week"
+msgstr "Savaitė"
+
+msgid "full_time"
+msgstr "Pilnas darbo laikas"
+
+msgid "part_time"
+msgstr "Nepilnas darbo laikas"
+
+msgid "permanent_job"
+msgstr "Nuolatinis darbas"
+
+msgid "prospect_of_permanent_job"
+msgstr "Perspektyva nuolatiniam darbui"
+
+msgid "recruitment_and_selection"
+msgstr "Įdarbinimas ir atranka"
+
+msgid "internal_employee"
+msgstr "Vidaus darbuotojas"
+
+msgid "freelance"
+msgstr "Laisvai samdomas"
+
+msgid "temporary_contract"
+msgstr "Laikinas kontraktas"
+
+msgid "side_job"
+msgstr "Papildomas darbas"
+
+msgid "interim"
+msgstr "Laikinas"
+
+msgid "on_call"
+msgstr "Budėjimo režimas"
+
+msgid "hybrid_work"
+msgstr "Hibridinis darbas"
+
+msgid "country_code"
+msgstr "Šalies kodas"
+
+msgid "search_country"
+msgstr "Ieškoti šalies"

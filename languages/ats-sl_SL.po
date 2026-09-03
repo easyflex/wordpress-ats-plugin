@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Slovenian\n"
+"Language: sl_SI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Mesec"
+
+msgid "week"
+msgstr "Teden"
+
+msgid "full_time"
+msgstr "Polni delovni čas"
+
+msgid "part_time"
+msgstr "Delo s krajšim delovnim časom"
+
+msgid "permanent_job"
+msgstr "Stalna zaposlitev"
+
+msgid "prospect_of_permanent_job"
+msgstr "Možnost stalne zaposlitve"
+
+msgid "recruitment_and_selection"
+msgstr "Zaposlovanje in izbor"
+
+msgid "internal_employee"
+msgstr "Notranji zaposleni"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Začasna pogodba"
+
+msgid "side_job"
+msgstr "Dodatno delo"
+
+msgid "interim"
+msgstr "Začasno"
+
+msgid "on_call"
+msgstr "Na klic"
+
+msgid "hybrid_work"
+msgstr "Hibridno delo"
+
+msgid "country_code"
+msgstr "Klicna koda države"
+
+msgid "search_country"
+msgstr "Iskanje države"

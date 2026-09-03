@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Maand"
+
+msgid "week"
+msgstr "Week"
+
+msgid "full_time"
+msgstr "Voltijd"
+
+msgid "part_time"
+msgstr "Deeltijd"
+
+msgid "permanent_job"
+msgstr "Vaste baan"
+
+msgid "prospect_of_permanent_job"
+msgstr "Kans op vaste baan"
+
+msgid "recruitment_and_selection"
+msgstr "Werving en selectie"
+
+msgid "internal_employee"
+msgstr "Interne medewerker"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Tijdelijk contract"
+
+msgid "side_job"
+msgstr "Bijbaan"
+
+msgid "interim"
+msgstr "Interim"
+
+msgid "on_call"
+msgstr "Op oproep"
+
+msgid "hybrid_work"
+msgstr "Hybride werken"
+
+msgid "country_code"
+msgstr "Landcode"
+
+msgid "search_country"
+msgstr "Zoek land"

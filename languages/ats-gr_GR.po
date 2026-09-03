@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Greek\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "month"
+msgstr "Μήνας"
+
+msgid "week"
+msgstr "Εβδομάδα"
+
+msgid "country_code"
+msgstr "Κωδικός χώρας"
+
+msgid "search_country"
+msgstr "Αναζήτηση χώρας"

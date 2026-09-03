@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Romanian\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "month"
+msgstr "Lună"
+
+msgid "week"
+msgstr "Săptămână"
+
+msgid "full_time"
+msgstr "Normă întreagă"
+
+msgid "part_time"
+msgstr "Normă parțială"
+
+msgid "permanent_job"
+msgstr "Loc de muncă permanent"
+
+msgid "prospect_of_permanent_job"
+msgstr "Perspectivă loc de muncă permanent"
+
+msgid "recruitment_and_selection"
+msgstr "Recrutare și selecție"
+
+msgid "internal_employee"
+msgstr "Angajat intern"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Contract temporar"
+
+msgid "side_job"
+msgstr "Job suplimentar"
+
+msgid "interim"
+msgstr "Interimar"
+
+msgid "on_call"
+msgstr "La cerere"
+
+msgid "hybrid_work"
+msgstr "Muncă hibridă"
+
+msgid "country_code"
+msgstr "Prefix țară"
+
+msgid "search_country"
+msgstr "Caută țara"
