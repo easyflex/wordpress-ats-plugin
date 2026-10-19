@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Hónap"
+
+msgid "week"
+msgstr "Hét"
+
+msgid "full_time"
+msgstr "Teljes munkaidő"
+
+msgid "part_time"
+msgstr "Részmunkaidő"
+
+msgid "permanent_job"
+msgstr "Állandó állás"
+
+msgid "prospect_of_permanent_job"
+msgstr "Állandó állás kilátása"
+
+msgid "recruitment_and_selection"
+msgstr "Toborzás és kiválasztás"
+
+msgid "internal_employee"
+msgstr "Belső munkatárs"
+
+msgid "freelance"
+msgstr "Szabadúszó"
+
+msgid "temporary_contract"
+msgstr "Ideiglenes szerződés"
+
+msgid "side_job"
+msgstr "Mellékállás"
+
+msgid "interim"
+msgstr "Átmeneti"
+
+msgid "on_call"
+msgstr "Ügyelet"
+
+msgid "hybrid_work"
+msgstr "Hibrid munka"
+
+msgid "country_code"
+msgstr "Országhívószám"
+
+msgid "search_country"
+msgstr "Ország keresése"

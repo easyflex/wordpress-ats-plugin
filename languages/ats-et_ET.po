@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Estonian\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "month"
+msgstr "Kuu"
+
+msgid "week"
+msgstr "Nädal"
+
+msgid "full_time"
+msgstr "Täistööaeg"
+
+msgid "part_time"
+msgstr "Osaline tööaeg"
+
+msgid "permanent_job"
+msgstr "Püsiv töökoht"
+
+msgid "prospect_of_permanent_job"
+msgstr "Võimalus püsivaks tööks"
+
+msgid "recruitment_and_selection"
+msgstr "Värbamine ja valik"
+
+msgid "internal_employee"
+msgstr "Sisemine töötaja"
+
+msgid "freelance"
+msgstr "Frei-lance"
+
+msgid "temporary_contract"
+msgstr "Ajutine leping"
+
+msgid "side_job"
+msgstr "Lisatöö"
+
+msgid "interim"
+msgstr "Ajutine"
+
+msgid "on_call"
+msgstr "Valvel"
+
+msgid "hybrid_work"
+msgstr "Hübriidtöö"
+
+msgid "country_code"
+msgstr "Riigikood"
+
+msgid "search_country"
+msgstr "Otsi riiki"

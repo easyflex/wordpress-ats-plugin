@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Bulgarian\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Месец"
+
+msgid "week"
+msgstr "Седмица"
+
+msgid "full_time"
+msgstr "Пълен работен ден"
+
+msgid "part_time"
+msgstr "Частична заетост"
+
+msgid "permanent_job"
+msgstr "Постоянна работа"
+
+msgid "prospect_of_permanent_job"
+msgstr "Перспектива за постоянна работа"
+
+msgid "recruitment_and_selection"
+msgstr "Набиране и подбор"
+
+msgid "internal_employee"
+msgstr "Вътрешен служител"
+
+msgid "freelance"
+msgstr "Фрийланс"
+
+msgid "temporary_contract"
+msgstr "Временен договор"
+
+msgid "side_job"
+msgstr "Допълнителна работа"
+
+msgid "interim"
+msgstr "Временен"
+
+msgid "on_call"
+msgstr "На повикване"
+
+msgid "hybrid_work"
+msgstr "Хибридна работа"
+
+msgid "country_code"
+msgstr "Телефонен код"
+
+msgid "search_country"
+msgstr "Търсене на държава"

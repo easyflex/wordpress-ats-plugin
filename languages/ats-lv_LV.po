@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Latvian\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Mēnesis"
+
+msgid "week"
+msgstr "Nedēļa"
+
+msgid "full_time"
+msgstr "Pilna slodze"
+
+msgid "part_time"
+msgstr "Nepilna slodze"
+
+msgid "permanent_job"
+msgstr "Pastāvīgs darbs"
+
+msgid "prospect_of_permanent_job"
+msgstr "Iespēja pastāvīgam darbam"
+
+msgid "recruitment_and_selection"
+msgstr "Atlase un pieņemšana darbā"
+
+msgid "internal_employee"
+msgstr "Iekšējais darbinieks"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Pagaidu līgums"
+
+msgid "side_job"
+msgstr "Papildu darbs"
+
+msgid "interim"
+msgstr "Pagaidu"
+
+msgid "on_call"
+msgstr "Gaidīšanas režīmā"
+
+msgid "hybrid_work"
+msgstr "Hibrīddarbs"
+
+msgid "country_code"
+msgstr "Valsts kods"
+
+msgid "search_country"
+msgstr "Meklēt valsti"

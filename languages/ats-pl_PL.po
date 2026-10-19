@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Polish\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "month"
+msgstr "Miesiąc"
+
+msgid "week"
+msgstr "Tydzień"
+
+msgid "full_time"
+msgstr "Pełny etat"
+
+msgid "part_time"
+msgstr "Niepełny etat"
+
+msgid "permanent_job"
+msgstr "Stałe zatrudnienie"
+
+msgid "prospect_of_permanent_job"
+msgstr "Perspektywa stałego zatrudnienia"
+
+msgid "recruitment_and_selection"
+msgstr "Rekrutacja i selekcja"
+
+msgid "internal_employee"
+msgstr "Pracownik wewnętrzny"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Umowa czasowa"
+
+msgid "side_job"
+msgstr "Praca dodatkowa"
+
+msgid "interim"
+msgstr "Tymczasowy"
+
+msgid "on_call"
+msgstr "Na wezwanie"
+
+msgid "hybrid_work"
+msgstr "Praca hybrydowa"
+
+msgid "country_code"
+msgstr "Kod kraju"
+
+msgid "search_country"
+msgstr "Szukaj kraju"

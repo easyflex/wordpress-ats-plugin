@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ats\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 12:00+0000\n"
+"PO-Revision-Date: 2025-10-08 12:00+0000\n"
+"Last-Translator: 302\n"
+"Language-Team: Slovak\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "month"
+msgstr "Mesiac"
+
+msgid "week"
+msgstr "Týždeň"
+
+msgid "full_time"
+msgstr "Plný úväzok"
+
+msgid "part_time"
+msgstr "Čiastočný úväzok"
+
+msgid "permanent_job"
+msgstr "Trvalé zamestnanie"
+
+msgid "prospect_of_permanent_job"
+msgstr "Perspektíva trvalého zamestnania"
+
+msgid "recruitment_and_selection"
+msgstr "Nábor a výber"
+
+msgid "internal_employee"
+msgstr "Interný zamestnanec"
+
+msgid "freelance"
+msgstr "Freelance"
+
+msgid "temporary_contract"
+msgstr "Dočasná zmluva"
+
+msgid "side_job"
+msgstr "Vedľajšia práca"
+
+msgid "interim"
+msgstr "Dočasný"
+
+msgid "on_call"
+msgstr "Na zavolanie"
+
+msgid "hybrid_work"
+msgstr "Hybridná práca"
+
+msgid "country_code"
+msgstr "Predvoľba krajiny"
+
+msgid "search_country"
+msgstr "Hľadať krajinu"
